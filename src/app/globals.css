@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+}
+
+@keyframes scan-beam {
+  0% {
+    transform: translateY(0%);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100%);
+    opacity: 0.2;
+  }
+}
+
+.animate-scan-beam {
+  animation: scan-beam 2s ease-in-out infinite;
+}
+
+@keyframes pulse-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-pulse-bar {
+  animation: pulse-bar 0.8s ease-in-out infinite;
+}
